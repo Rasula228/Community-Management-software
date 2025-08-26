@@ -3,7 +3,7 @@ import { Controller, Get, Post, Body, Param } from '@nestjs/common';
 import { MapService } from './map.service';
 import { CreateMapDto } from './dto/create-map.dto'; // leaflet map plug-in//
 import { MapLocation } from './entities/map.entity';
-@Controller('map')
+@Controller('map')  
 export class MapController {
   constructor(private readonly mapService: MapService) {}
 
